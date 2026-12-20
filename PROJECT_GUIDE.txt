@@ -1,0 +1,1 @@
+ShopEasy project. See README.md for setup and demo credentials.
